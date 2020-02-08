@@ -1,1 +1,0 @@
-This is the hub for meta related pages EX: Status updates and Change logs
