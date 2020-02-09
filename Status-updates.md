@@ -1,3 +1,7 @@
+Status 5 (17:04 2-9-20): Indev 2 roadmap
+
+For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff
+
 Status 4 (12:46 2-7-20): First Indev release!
 
 The first Indev release for the mod has been released! The mod is not in a playable state but you can see what changes the mod makes so far. Just download it at Indev-1 in the releases section.
