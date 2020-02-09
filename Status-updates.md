@@ -1,6 +1,6 @@
-Status 5 (17:04 2-9-20): Indev 2
+Status 5 (17:04 2-9-20): Indev roadmap and naming
 
-For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff. Indev will mostly be changing states and countries
+For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff. Indev will mostly be changing states and countries. As for naming I will change the naming scheme to just be the number of the release. So indev 1.0.1 will just be known as indev 2
 
 Status 4 (12:46 2-7-20): First Indev release!
 
