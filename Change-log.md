@@ -1,3 +1,7 @@
+Dev build 3:
+
+Made Russia monarchist
+
 InDev 1.0.1:
 
 Bug Fixes
