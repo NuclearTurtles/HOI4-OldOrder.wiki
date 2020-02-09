@@ -2,6 +2,8 @@ Status 6 (17:25 2-9-20): Dev builds
 
 Hi, from now on i will call "indev builds" "dev builds". This is so in the future i can release dev builds for actual releases. 
 
+EDIT 1: I will no longer add commits due to them being pointless considering the releases section
+
 Status 5 (17:04 2-9-20): Indev roadmap
 
 For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff. Indev will mostly be changing states and countries.
