@@ -1,6 +1,6 @@
-Status 5 (17:04 2-9-20): Indev 2 roadmap
+Status 5 (17:04 2-9-20): Indev 2
 
-For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff
+For indev 2 I will fix some of the states, make Austria bigger, and in general fix other country related stuff. Indev will mostly be changing states and countries
 
 Status 4 (12:46 2-7-20): First Indev release!
 
