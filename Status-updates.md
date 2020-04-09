@@ -1,3 +1,7 @@
+Status 7 (14:54 4-9-20): 1.9
+
+Hi, I am starting work again on the mod. The frist thing on the to do list is to update to 1.9.1(mod is currently on 1.8.2).
+
 Status 6 (17:25 2-9-20): Dev builds
 
 Hi, from now on i will call "indev builds" "dev builds". This is so in the future i can release dev builds for actual releases. 
