@@ -1,4 +1,5 @@
 Status updates will now be done on the NTS discord https://discord.gg/x7cN7Kk
+
 Status 7 (14:54 4-9-20): 1.9
 
 Hi, I am starting work again on the mod. The frist thing on the to do list is to update to 1.9.1(mod is currently on 1.8.2).
